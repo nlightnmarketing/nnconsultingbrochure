@@ -1652,3 +1652,20 @@ body {
     .nav-links { gap: 20px; }
     .nav-links a { font-size: 0.82rem; }
 }
+
+/* ─── Home hero: one focus, quiet links to the other services ─── */
+.hero-also {
+    margin-top: 28px;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.85rem;
+    letter-spacing: 0.02em;
+    color: var(--gray-600);
+    line-height: 1.8;
+}
+.hero-also a {
+    color: var(--blue);
+    text-decoration: none;
+    border-bottom: 1px dashed var(--blue-soft);
+}
+.hero-also a:hover { border-bottom-style: solid; }
+.hero-also span { margin: 0 8px; color: var(--yellow-deep); }
