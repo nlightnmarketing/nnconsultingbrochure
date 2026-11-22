@@ -1669,3 +1669,62 @@ body {
 }
 .hero-also a:hover { border-bottom-style: solid; }
 .hero-also span { margin: 0 8px; color: var(--yellow-deep); }
+
+/* ─── Consulting vs individual sessions: kept visibly apart ─── */
+.offer-price.offer-price-text { font-size: 1.6rem; line-height: 1.25; margin-bottom: 18px; }
+
+.offer-aside {
+    margin-top: 28px;
+    padding-top: 18px;
+    border-top: 1px dashed var(--gray-200);
+    font-size: 1.02rem;
+    line-height: 1.6;
+    color: var(--gray-600);
+}
+.offer-aside a { color: var(--blue); font-weight: 600; white-space: nowrap; }
+.offer-aside-tag {
+    display: inline-block;
+    margin-right: 8px;
+    padding: 2px 10px;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    background: var(--yellow-tint);
+    color: var(--ink);
+    border-radius: 10px 6px 12px 7px;
+}
+
+.doors {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 32px;
+}
+.door {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+    padding: 20px 22px;
+    background: var(--paper);
+    border: 2px solid var(--c);
+    border-radius: 18px 12px 20px 10px / 12px 20px 10px 18px;
+    box-shadow: 0 5px 0 var(--ct);
+    color: var(--ink);
+    text-decoration: none;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+.door:hover { transform: translateY(-3px); box-shadow: 0 8px 0 var(--ct); }
+.door-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--c);
+}
+.door.c-yellow .door-tag { color: var(--yellow-deep); }
+.door-title { font-size: 1.3rem; font-weight: 800; line-height: 1.2; }
+.door-sub { font-size: 0.98rem; line-height: 1.5; color: var(--gray-600); }
+.door-go { margin-top: auto; padding-top: 6px; font-family: 'DM Mono', monospace; font-size: 0.82rem; color: var(--blue); }
+@media (max-width: 640px) { .doors { grid-template-columns: minmax(0, 1fr); } }
