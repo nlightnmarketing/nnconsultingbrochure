@@ -374,6 +374,7 @@ img {
 .clients-track {
     display: flex;
     gap: 40px;
+    padding-right: 40px; /* same gap where the two copies of the list meet */
     align-items: center;
     flex: 0 0 auto;
 }
@@ -404,10 +405,16 @@ img {
     max-width: 450px !important;
 }
 
+/* Lifelong's SVG has no built-in whitespace, so the 180px rule above makes it huge */
+.client-item img[src*="Lifelong"] {
+    height: auto !important;
+    max-height: 60px !important;
+    width: 160px;
+    max-width: 160px !important;
+}
+
 .client-item.zirkly-container {
-    background: var(--gray-100);
-    padding: 15px 20px;
-    border-radius: 8px;
+    background: transparent;
 }
 
 .client-item img:hover {
