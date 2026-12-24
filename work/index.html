@@ -17,7 +17,7 @@
     <title>Our Work — NLightN Consulting</title>
     <meta name="description" content="Portfolio of AI-powered software we've built, from quick prototypes to full applications across healthcare, fintech, education, and more.">
     <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@300;600;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/site.css?v=20261221">
+    <link rel="stylesheet" href="/site.css?v=20261224">
 </head>
 <body>
 
@@ -29,7 +29,7 @@
         <div class="hero-copy">
         <p class="section-label">Portfolio</p>
         <h1 class="hero-title">Work That<br>Ships.</h1>
-        <p class="hero-sub">Real projects built for real clients, from rapid prototypes to full production applications. Every one powered by AI-assisted development.</p>
+        <p class="hero-sub">20 projects, built for clients and as our own products, from rapid prototypes to full production applications. Every one was built with AI-assisted development.</p>
         </div>
         <div class="hero-art" aria-hidden="true"><img src="/assets/viz/hero-swirl.svg" alt="" width="520" height="480"></div>
         </div>
@@ -37,162 +37,627 @@
 </div>
 
 <div class="container">
-    <section class="section" style="border-top: none; padding-top: 0;">
-        <div class="portfolio-grid">
-            <div class="portfolio-item">
-                <img class="screenshot-img" src="/assets/greensbrowns.png" alt="GreensBrowns: map of garden waste pickups across Bengaluru">
-                <div class="portfolio-body">
-                    <h3 class="portfolio-name">GreensBrowns: Garden Waste Pickup Platform for Bengaluru</h3>
-                    <p class="portfolio-desc">Operations platform linking apartments and tech parks that generate garden waste with the processors who compost it. Sites book pickups on the web or WhatsApp, the operations team plans jobs by area on a city map, and drivers and processors confirm each step on WhatsApp.</p>
-                </div>
+    <section class="section work-section" id="work-featured" aria-labelledby="featured-title">
+        <h2 class="work-sr" id="featured-title">Featured projects</h2>
+        <div class="work-filter" hidden>
+            <div>
+                <label for="work-field">Projects</label>
+                <select id="work-field">
+                    <option value="">All projects</option>
+                    <option value="tools">AI and business tools</option>
+                    <option value="education">Education and learning</option>
+                    <option value="health">Health</option>
+                    <option value="public">Nonprofits and public interest</option>
+                    <option value="platforms">Platforms and marketplaces</option>
+                </select>
             </div>
-
-            <div class="portfolio-item">
-                <img class="screenshot-img" src="/assets/people-intelligence.png" alt="NLightN People Intelligence: Power BI workforce overview dashboard">
-                <div class="portfolio-body">
-                    <h3 class="portfolio-name">NLightN People Intelligence: Prescriptive HR Analytics on Power BI</h3>
-                    <p class="portfolio-desc">People analytics built for non-profit and foundation workforces, from field programmes to schools and grants teams. It takes HR system extracts through a Python pipeline into a 9-page Power BI model covering workforce, attrition, flight risk with recommended actions, hiring, pay, performance and skills, across every worker type.</p>
-                </div>
+            <div>
+                <label for="work-tech">Tech stack</label>
+                <select id="work-tech">
+                    <option value="">All technologies</option>
+                    <optgroup label="Web and apps">
+                        <option value="next-js">Next.js</option>
+                        <option value="angular">Angular</option>
+                        <option value="typescript">TypeScript</option>
+                        <option value="php">PHP</option>
+                        <option value="drupal">Drupal</option>
+                        <option value="wordpress">WordPress</option>
+                        <option value="katex">KaTeX</option>
+                    </optgroup>
+                    <optgroup label="Backend">
+                        <option value="python">Python</option>
+                        <option value="python-flask">Python Flask</option>
+                        <option value="python-django">Python Django</option>
+                        <option value="celery">Celery</option>
+                        <option value="prefect">Prefect</option>
+                        <option value="playwright">Playwright</option>
+                        <option value="apache">Apache</option>
+                        <option value="linux">Linux</option>
+                    </optgroup>
+                    <optgroup label="AI">
+                        <option value="openai">OpenAI</option>
+                        <option value="openai-whisper">OpenAI Whisper</option>
+                        <option value="claude">Claude</option>
+                        <option value="llamaindex">LlamaIndex</option>
+                        <option value="pinecone">Pinecone</option>
+                        <option value="rag">RAG</option>
+                    </optgroup>
+                    <optgroup label="Data">
+                        <option value="mysql">MySQL</option>
+                        <option value="postgresql">PostgreSQL</option>
+                        <option value="mongodb">MongoDB</option>
+                        <option value="redis">Redis</option>
+                        <option value="supabase">Supabase</option>
+                        <option value="databricks">Databricks</option>
+                        <option value="power-bi">Power BI</option>
+                    </optgroup>
+                    <optgroup label="Cloud and monitoring">
+                        <option value="docker">Docker</option>
+                        <option value="aws">AWS</option>
+                        <option value="azure">Azure</option>
+                        <option value="cloudflare">Cloudflare</option>
+                        <option value="pydantic-logfire">Pydantic Logfire</option>
+                        <option value="grafana">Grafana</option>
+                    </optgroup>
+                    <optgroup label="Platforms and integrations">
+                        <option value="whatsapp">WhatsApp</option>
+                        <option value="oracle-peoplesoft">Oracle PeopleSoft</option>
+                        <option value="microsoft-365-sso">Microsoft 365 SSO</option>
+                        <option value="frappe-erpnext">Frappe ERPNext</option>
+                        <option value="moodle-lms-api">Moodle LMS API</option>
+                        <option value="openedx">OpenEdx</option>
+                        <option value="leaflet">Leaflet</option>
+                        <option value="openstreetmap">OpenStreetMap</option>
+                    </optgroup>
+                </select>
             </div>
+        </div>
+        <div class="work-grid">
+            <article class="portfolio-item work-card" id="fridayi" data-field="tools" data-tech="next-js python-flask cloudflare whatsapp docker pydantic-logfire python">
+              <div class="work-media"><img src="/assets/work/fridayi.webp" alt="FRIDAYi overview screen with follow-ups, leads, projects and payments due" width="1176" height="729"></div>
+              <div class="portfolio-body">
+                <p class="work-kind">AI and business tools · Our product</p>
+                <h3 class="portfolio-name"><a class="work-open" href="#fridayi">FRIDAYi: an AI teammate that keeps a team on track</a></h3>
+                <p class="portfolio-desc">Keeps track of every task, follow-up, document and payment, and tells each person what is theirs today. Works in the app and on WhatsApp.</p>
+                <span class="work-cue" aria-hidden="true">View project</span>
+              </div>
+              <div class="work-detail">
+               <div class="work-detail-main">
+                <h3>The problem</h3>
+                <p>Clients ask for things on WhatsApp, decisions are made in meetings and invoices wait for replies. Someone has to remember all of it, so follow-ups go out late and the month’s numbers come together only when somebody finds the time.</p>
+                <h3>What we built</h3>
+                <p>One workspace for sales, projects, documents and money, with an assistant you talk to in plain words. It turns notes and chats into tasks with an owner and a date, plans each person’s day and shows the follow-ups that are due. Nothing changes until you confirm it.</p>
+                <h3>Results</h3>
+                <ul class="work-points"><li>NLightN runs on it: our pipeline, projects, proposals and finances</li><li>The sales chatbot on this website is a FRIDAYi agent</li></ul>
+               </div>
+               <div class="work-detail-side">
+                <h3>Key features</h3>
+                <ul class="work-points"><li>A daily plan for each person, in the app or on WhatsApp</li><li>A website agent that answers visitors and adds leads</li><li>Quotes, GST invoices and bank statements in one place</li><li>Answers from your own files, with sources</li></ul>
+                <h3>Tech stack</h3>
+                <ul class="work-stack"><li>Next.js</li><li>Python Flask</li><li>Render</li><li>Cloudflare</li><li>WhatsApp</li><li>Docker</li><li>Pydantic Logfire</li></ul>
+                <p><a class="btn btn-primary" href="https://fridayi.com/" target="_blank" rel="noopener">Visit fridayi.com</a></p>
+               </div>
+              </div>
+            </article>
 
-            <div class="portfolio-item">
-                <img class="screenshot-img" src="/assets/Health-Triaging.png" alt="Triaging application for public health centre">
-                <div class="portfolio-body">
-                    <h3 class="portfolio-name">Triaging Application for Public Health Centre</h3>
-                    <p class="portfolio-desc">Rapid-prototype patient triaging system for a public health initiative — quick intake assessment and priority routing.</p>
-                </div>
-            </div>
+            <article class="portfolio-item work-card" id="docchat" data-field="tools" data-tech="angular python-flask llamaindex openai pinecone mysql mongodb redis celery docker aws pydantic-logfire python">
+              <div class="work-media"><svg class="work-diagram" viewBox="0 0 800 450" role="img" aria-label="Your files go into DocChat, which returns an answer with its sources"><path d="M250 105 C310 105 300 215 345 220" fill="none" stroke="var(--gray-400)" stroke-width="2.5" stroke-dasharray="7 7"/><path d="M250 225 H345" fill="none" stroke="var(--gray-400)" stroke-width="2.5" stroke-dasharray="7 7"/><path d="M250 345 C310 345 300 235 345 230" fill="none" stroke="var(--gray-400)" stroke-width="2.5" stroke-dasharray="7 7"/><path d="M535 225 H580" fill="none" stroke="var(--gray-400)" stroke-width="2.5" stroke-dasharray="7 7"/><rect x="50" y="71" width="200" height="80" rx="16" fill="var(--yellow-tint)"/><rect x="50" y="65" width="200" height="80" rx="16" fill="#fff" stroke="var(--yellow-deep)" stroke-width="2.5"/><text class="mm-node-text" x="150.0" y="113.0" text-anchor="middle">PDFs</text><rect x="50" y="191" width="200" height="80" rx="16" fill="var(--yellow-tint)"/><rect x="50" y="185" width="200" height="80" rx="16" fill="#fff" stroke="var(--yellow-deep)" stroke-width="2.5"/><text class="mm-node-text" x="150.0" y="233.0" text-anchor="middle">Word files</text><rect x="50" y="311" width="200" height="80" rx="16" fill="var(--yellow-tint)"/><rect x="50" y="305" width="200" height="80" rx="16" fill="#fff" stroke="var(--yellow-deep)" stroke-width="2.5"/><text class="mm-node-text" x="150.0" y="353.0" text-anchor="middle">PDF links</text><rect x="345" y="171" width="190" height="120" rx="16" fill="var(--blue-tint)"/><rect x="345" y="165" width="190" height="120" rx="16" fill="#fff" stroke="var(--blue)" stroke-width="2.5"/><text class="mm-node-text" x="440.0" y="223.0" text-anchor="middle">DocChat</text><text class="mm-leaf-text" x="440.0" y="251.0" text-anchor="middle">finds the part</text><rect x="580" y="171" width="180" height="120" rx="16" fill="var(--red-tint)"/><rect x="580" y="165" width="180" height="120" rx="16" fill="#fff" stroke="var(--red)" stroke-width="2.5"/><text class="mm-node-text" x="670.0" y="223.0" text-anchor="middle">Answer</text><text class="mm-leaf-text" x="670.0" y="251.0" text-anchor="middle">with sources</text></svg></div>
+              <div class="portfolio-body">
+                <p class="work-kind">AI and business tools · Client project</p>
+                <h3 class="portfolio-name"><a class="work-open" href="#docchat">DocChat: answers from your own documents</a></h3>
+                <p class="portfolio-desc">Upload files into collections, ask a question in plain words and get an answer with the references behind it.</p>
+                <span class="work-cue" aria-hidden="true">View project</span>
+              </div>
+              <div class="work-detail">
+               <div class="work-detail-main">
+                <h3>The problem</h3>
+                <p>The answer is usually in a file somewhere. Finding it means knowing which document to open and then reading through it.</p>
+                <h3>What we built</h3>
+                <p>People upload documents into collections and describe what each one holds. DocChat finds the passages that matter, writes the answer and lists the references, so anyone can check it against the original.</p>
+               </div>
+               <div class="work-detail-side">
+                <h3>Key features</h3>
+                <ul class="work-points"><li>Upload files, or add a PDF by its link</li><li>Collections, so a question searches the right set of files</li><li>References with each answer</li><li>Search by content or by file details</li><li>Earlier chats kept for each user</li></ul>
+                <h3>Tech stack</h3>
+                <ul class="work-stack"><li>Angular</li><li>Python Flask</li><li>LlamaIndex</li><li>OpenAI</li><li>Pinecone</li><li>MySQL</li><li>MongoDB</li><li>Redis</li><li>Celery</li><li>Docker</li><li>AWS</li><li>Pydantic Logfire</li></ul>
+               </div>
+              </div>
+            </article>
 
-            <div class="portfolio-item">
-                <img class="screenshot-img" src="/assets/ETF.png" alt="Platform for tokenised ETFs">
-                <div class="portfolio-body">
-                    <h3 class="portfolio-name">Platform for Tokenised ETFs</h3>
-                    <p class="portfolio-desc">Proof-of-concept platform for tokenized ETF trading and portfolio visualization for a fintech venture.</p>
-                </div>
-            </div>
+            <article class="portfolio-item work-card" id="greensbrowns" data-field="platforms" data-tech="next-js typescript supabase leaflet openstreetmap whatsapp">
+              <div class="work-media"><img src="/assets/work/greensbrowns.webp" alt="GreensBrowns job map with garden waste pickups across Bengaluru" width="1118" height="603" loading="lazy"></div>
+              <div class="portfolio-body">
+                <p class="work-kind">Platforms and marketplaces · Client project</p>
+                <h3 class="portfolio-name"><a class="work-open" href="#greensbrowns">GreensBrowns: garden waste pickups for Bengaluru</a></h3>
+                <p class="portfolio-desc">Links apartments and tech parks that generate garden waste with the processors who compost it, from booking to final delivery.</p>
+                <span class="work-cue" aria-hidden="true">View project</span>
+              </div>
+              <div class="work-detail">
+               <div class="work-detail-main">
+                <h3>The problem</h3>
+                <p>Large sites in Bengaluru produce garden waste in bulk. Getting it to a composter takes a booking, a vehicle, a driver and a processor ready to receive it, and the site needs compliance records at the end.</p>
+                <h3>What we built</h3>
+                <p>Sites book pickups on the web or WhatsApp. The operations team plans jobs by area on a city map, and drivers and processors confirm each step on WhatsApp.</p>
+               </div>
+               <div class="work-detail-side">
+                <h3>Key features</h3>
+                <ul class="work-points"><li>Suggested jobs based on location and vehicle capacity</li><li>Photos to confirm pickup and delivery</li><li>WhatsApp steps for drivers and processors, with no app to install</li><li>Compliance documents for each site</li></ul>
+                <h3>Tech stack</h3>
+                <ul class="work-stack"><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Supabase</li><li>Leaflet</li><li>OpenStreetMap</li><li>WhatsApp Business API</li><li>Vercel</li></ul>
+                <p><a class="btn btn-primary" href="https://www.greensbrowns.com/" target="_blank" rel="noopener">Visit greensbrowns.com</a></p>
+               </div>
+              </div>
+            </article>
 
-            <div class="portfolio-item">
-                <img class="screenshot-img" src="/assets/storyfulls.png" alt="Children's books portal for parents">
-                <div class="portfolio-body">
-                    <h3 class="portfolio-name">Children's Books Portal for Parents</h3>
-                    <p class="portfolio-desc">Curated discovery portal for parents to find age-appropriate children's books with smart filtering.</p>
-                </div>
-            </div>
+            <article class="portfolio-item work-card" id="policybot" data-field="tools" data-tech="oracle-peoplesoft microsoft-365-sso azure rag python-flask next-js aws mysql openai claude pinecone pydantic-logfire python">
+              <div class="work-media"><img src="/assets/work/policybot.webp" alt="HR assistant showing leave balances on desktop and mobile" width="1366" height="768" loading="lazy"></div>
+              <div class="portfolio-body">
+                <p class="work-kind">AI and business tools · Client project</p>
+                <h3 class="portfolio-name"><a class="work-open" href="#policybot">PolicyBot: an AI HR assistant inside PeopleSoft</a></h3>
+                <p class="portfolio-desc">Answers HR policy questions at any hour for 1,500+ employees across 40 locations, in 4 languages.</p>
+                <span class="work-cue" aria-hidden="true">View project</span>
+              </div>
+              <div class="work-detail">
+               <div class="work-detail-main">
+                <h3>The problem</h3>
+                <p>Employees across 40 locations needed the same answer to the same HR question, in their own language and outside office hours.</p>
+                <h3>What we built</h3>
+                <p>A conversational assistant built into Oracle PeopleSoft. It answers questions on HR policies, leave rules and compliance updates from the current version of each policy.</p>
+                <h3>Results</h3>
+                <ul class="work-points"><li>HR support available 24/7</li><li>The same guidance across regions and languages</li><li>More time for HR teams to spend on people work</li></ul>
+               </div>
+               <div class="work-detail-side">
+                <h3>Key features</h3>
+                <ul class="work-points"><li>Answers that track policy versions</li><li>Voice input</li><li>English, Hindi, Tamil and Telugu</li><li>Audit logs for compliance reporting</li></ul>
+                <h3>Tech stack</h3>
+                <ul class="work-stack"><li>Oracle PeopleSoft</li><li>Microsoft 365 SSO</li><li>Azure</li><li>RAG</li><li>Python Flask</li><li>Next.js</li><li>AWS</li><li>MySQL</li><li>OpenAI</li><li>Claude</li><li>Pinecone</li><li>Pydantic Logfire</li></ul>
+               </div>
+              </div>
+            </article>
 
-            <div class="portfolio-item">
-                <img class="screenshot-img" src="/assets/grant_maker.png" alt="AI-powered document drafting for grant applications">
-                <div class="portfolio-body">
-                    <h3 class="portfolio-name">AI-Powered Document Drafting for Grant Applications</h3>
-                    <p class="portfolio-desc">AI-driven workflow for drafting, reviewing, and iterating on grant application documents, reducing preparation time dramatically.</p>
-                </div>
-            </div>
+            <article class="portfolio-item work-card" id="competition-portal" data-field="education" data-tech="angular python-django postgresql redis celery aws pydantic-logfire grafana python">
+              <div class="work-media is-contain"><img src="/assets/work/competition-portal.webp" alt="Competition portal dashboards for schools, submissions and awards" width="1366" height="568" loading="lazy"></div>
+              <div class="portfolio-body">
+                <p class="work-kind">Education and learning · Client project</p>
+                <h3 class="portfolio-name"><a class="work-open" href="#competition-portal">School sustainability competition portal</a></h3>
+                <p class="portfolio-desc">Runs a national schools competition from outreach to results, for 1,500+ schools and 10,000+ participants.</p>
+                <span class="work-cue" aria-hidden="true">View project</span>
+              </div>
+              <div class="work-detail">
+               <div class="work-detail-main">
+                <h3>The problem</h3>
+                <p>A national competition brings together partner organisations, teachers, student teams and a jury. The core team needed one live view of all of them, from first outreach to final results.</p>
+                <h3>What we built</h3>
+                <p>One portal with a separate workspace for each role. Partners manage their schools, teachers register teams, students submit projects and the jury scores them, while the core team follows progress on dashboards.</p>
+                <h3>Results</h3>
+                <ul class="work-points"><li>1,500+ schools and 10,000+ participants supported</li><li>Live progress for the core team and its partners</li></ul>
+               </div>
+               <div class="work-detail-side">
+                <h3>Key features</h3>
+                <ul class="work-points"><li>Outreach tracking for partners, teachers and schools</li><li>Project uploads with AI-assisted plagiarism checks</li><li>Multi-stage review and jury scoring</li><li>Role-based access with audit trails</li></ul>
+                <h3>Tech stack</h3>
+                <ul class="work-stack"><li>Angular</li><li>Python Django</li><li>PostgreSQL</li><li>Redis</li><li>Celery</li><li>AWS</li><li>Pydantic Logfire</li><li>Grafana</li></ul>
+               </div>
+              </div>
+            </article>
 
-            <div class="portfolio-item">
-                <img class="screenshot-img" src="/assets/Health-analytics-screenshot.png" alt="Cross-Application Analytics for Public Health">
-                <div class="portfolio-body">
-                    <h3 class="portfolio-name">AI Cross-Application Analytics for Public Health</h3>
-                    <p class="portfolio-desc">Analytics platform connecting data across multiple public health programmes, surfacing insights via natural language queries, web dashboards, and WhatsApp.</p>
-                </div>
-            </div>
-
-            <div class="portfolio-item">
-                <img class="screenshot-img" src="/assets/PIP.png" alt="AI-powered public information gathering">
-                <div class="portfolio-body">
-                    <h3 class="portfolio-name">AI-Powered Public Information Gathering</h3>
-                    <p class="portfolio-desc">AI-powered extraction and categorization tool for gathering public information at scale.</p>
-                </div>
-            </div>
-
-            <div class="portfolio-item">
-                <img class="screenshot-img" src="/assets/keeptrack.png" alt="KeepTrack — manager's aide for small teams">
-                <div class="portfolio-body">
-                    <h3 class="portfolio-name">KeepTrack — Manager's Aide for Small Teams</h3>
-                    <p class="portfolio-desc">Fullstack task and team management app for startup managers — lightweight, opinionated project tracking.</p>
-                </div>
-            </div>
-
-            <div class="portfolio-item">
-                <img class="screenshot-img" src="/assets/learnr.png" alt="LEarnr — self-learning with AI">
-                <div class="portfolio-body">
-                    <h3 class="portfolio-name">LEarnr — Self-Learning with AI</h3>
-                    <p class="portfolio-desc">Adaptive learning app with AI-personalized study paths, practice material generation, and mastery tracking.</p>
-                </div>
-            </div>
-
-            <div class="portfolio-item">
-                <img class="screenshot-img" src="/assets/outscore.png" alt="OutScore — companion AI app for schools">
-                <div class="portfolio-body">
-                    <h3 class="portfolio-name">OutScore — Companion AI App for Schools</h3>
-                    <p class="portfolio-desc">AI companion for schools — assignments, exam prep, and performance tracking for students.</p>
-                </div>
-            </div>
-
-            <div class="portfolio-item">
-                <img class="screenshot-img" src="/assets/docguide.jpeg" alt="WhatsApp-based L&amp;D with AI assessment">
-                <div class="portfolio-body">
-                    <h3 class="portfolio-name">WhatsApp-Based L&amp;D with AI Assessment</h3>
-                    <p class="portfolio-desc">WhatsApp-native micro-learning platform delivering bite-sized training modules with AI-graded assessments for distributed workforces.</p>
-                </div>
-            </div>
-
-            <div class="portfolio-item">
-                <img class="screenshot-img" src="/assets/project-4.png" alt="School Sustainability Education Competition Portal">
-                <div class="portfolio-body">
-                    <h3 class="portfolio-name">School Sustainability Education Competition Portal</h3>
-                    <p class="portfolio-desc">Full-featured competition platform for sustainability education — 1,500+ schools, 10,000+ participants, outreach workflows, partner portals, submissions, judging, and results.</p>
-                </div>
-            </div>
-
-            <div class="portfolio-item">
-                <img class="screenshot-img" src="/assets/project-1-5.png" alt="Public incident tracking portal">
-                <div class="portfolio-body">
-                    <h3 class="portfolio-name">Public Incident Tracking Portal</h3>
-                    <p class="portfolio-desc">Comprehensive incident reporting and tracking system — real-time dashboards, escalation workflows, and audit trails.</p>
-                </div>
-            </div>
-
-            <div class="portfolio-item">
-                <img class="screenshot-img" src="/assets/Health-analytics-screenshot.png" alt="NLP Healthcare Analytics Platform">
-                <div class="portfolio-body">
-                    <h3 class="portfolio-name">NLP for Healthcare Program Analytics</h3>
-                    <p class="portfolio-desc">Enterprise-grade NLP platform processing patient records, lab and pharmacy data to deliver actionable insights for one of India's largest public health initiatives.</p>
-                </div>
-            </div>
-
-            <div class="portfolio-item">
-                <img class="screenshot-img" src="/assets/project-2.png" alt="PolicyBot HR Assistant">
-                <div class="portfolio-body">
-                    <h3 class="portfolio-name">PolicyBot: AI-Powered HR Assistant</h3>
-                    <p class="portfolio-desc">Conversational AI assistant integrated into Oracle PeopleSoft, providing 24/7 HR policy guidance to 1,500+ employees across 40 locations in 4 languages.</p>
-                </div>
-            </div>
-
-            <div class="portfolio-item">
-                <img class="screenshot-img" src="/assets/Fractional-CTO-screenshot.png" alt="Fractional CTO for National IT Foundation">
-                <div class="portfolio-body">
-                    <h3 class="portfolio-name">Fractional CTO for National IT Foundation</h3>
-                    <p class="portfolio-desc">Tech consultancy as fractional CTO for a foundation supporting 150+ grantees — re-architecting for cost control and DevOps modernisation across multiple projects. One example of the value delivered: on an OpenEdx project, cut infrastructure costs by 41% ($1.2M annual savings) and achieved 99.99% uptime.</p>
-                </div>
-            </div>
-
-            <div class="portfolio-item">
-                <img class="screenshot-img" src="/assets/Spoken%20English%20App%20screenshots.png" alt="Spoken English Coach App">
-                <div class="portfolio-body">
-                    <h3 class="portfolio-name">Spoken English Coach with Moodle Integration</h3>
-                    <p class="portfolio-desc">AI-driven mobile app assessing pronunciation, grammar, and fluency for 6,000 rural scholarship students with Moodle LMS integration and teacher dashboards.</p>
-                </div>
-            </div>
-
-            <div class="portfolio-item">
-                <div class="portfolio-body">
-                    <h3 class="portfolio-name">GenAI Agentic Returns Processing on ERPNext</h3>
-                    <p class="portfolio-desc">Agentic AI solution automating returns processing for a large D2C brand on Frappe ERPNext. Covered end-to-end requirements discovery — mapping trigger points across ERP, warehouse, shipment tracking, and partner discrepancy systems — to streamline highly manual returns workflows for Quick Commerce and E-commerce channel partners.</p>
-                </div>
-            </div>
-
+            <article class="portfolio-item work-card" id="health-programme-analytics" data-field="health" data-tech="python-flask next-js aws docker mysql openai claude pinecone pydantic-logfire python">
+              <div class="work-media is-contain"><img src="/assets/work/health-nlp.webp" alt="Healthcare charts generated from a plain English question" width="1366" height="542" loading="lazy"></div>
+              <div class="portfolio-body">
+                <p class="work-kind">Health · Client project</p>
+                <h3 class="portfolio-name"><a class="work-open" href="#health-programme-analytics">AI analytics for a large public health programme</a></h3>
+                <p class="portfolio-desc">Reads patient records, lab and pharmacy data, and answers questions about them in plain English with charts.</p>
+                <span class="work-cue" aria-hidden="true">View project</span>
+              </div>
+              <div class="work-detail">
+               <div class="work-detail-main">
+                <h3>The problem</h3>
+                <p>Programme data sat in PDFs and in the database of a healthcare application. Leaders needed answers that drew on both.</p>
+                <h3>What we built</h3>
+                <p>An NLP platform that takes in patient, lab and pharmacy records for one of India’s largest public health initiatives. Programme leaders ask questions in plain English and get written answers with charts.</p>
+                <h3>Results</h3>
+                <ul class="work-points"><li>Faster decisions from complex clinical data</li><li>Patterns in patient journeys and treatment made visible across programmes</li></ul>
+               </div>
+               <div class="work-detail-side">
+                <h3>Key features</h3>
+                <ul class="work-points"><li>Reads PDFs and application databases</li><li>Questions across several programmes at once</li><li>Secure cloud deployment</li></ul>
+                <h3>Tech stack</h3>
+                <ul class="work-stack"><li>Python Flask</li><li>Next.js</li><li>AWS</li><li>Docker</li><li>MySQL</li><li>OpenAI</li><li>Claude</li><li>Pinecone</li><li>Pydantic Logfire</li></ul>
+               </div>
+              </div>
+            </article>
         </div>
     </section>
+
+    <section class="section work-section" data-segment="tools" aria-labelledby="seg-tools">
+        <h2 class="section-title" id="seg-tools" tabindex="-1">AI and business tools</h2>
+        <div class="work-grid cols-3">
+            <article class="portfolio-item work-card" id="people-intelligence" data-field="tools" data-tech="python power-bi">
+              <div class="work-media"><img src="/assets/work/people-intelligence.webp" alt="People Intelligence workforce overview in Power BI" width="886" height="478" loading="lazy"></div>
+              <div class="portfolio-body">
+                <p class="work-kind">AI and business tools · Our product</p>
+                <h3 class="portfolio-name"><a class="work-open" href="#people-intelligence">NLightN People Intelligence: HR analytics on Power BI</a></h3>
+                <p class="portfolio-desc">People analytics built for non-profit and foundation workforces, from field programmes to schools and grants teams.</p>
+                <span class="work-cue" aria-hidden="true">View project</span>
+              </div>
+              <div class="work-detail">
+               <div class="work-detail-main">
+                <h3>The problem</h3>
+                <p>Most HR reports describe who has already left. Foundations with field teams, schools and grants staff also need to see who may leave next, and what to do about it.</p>
+                <h3>What we built</h3>
+                <p>HR system extracts run through a Python pipeline into a 9-page Power BI model. A risk model scores the chance of each person leaving within 12 months, shows the main reasons and suggests an action with its cost.</p>
+               </div>
+               <div class="work-detail-side">
+                <h3>Key features</h3>
+                <ul class="work-points"><li>Workforce, attrition, hiring, pay, performance and skills</li><li>Flight risk with recommended actions</li><li>Scenario planner for growth and attrition</li><li>Every worker type, from regular staff to consultants</li></ul>
+                <h3>Tech stack</h3>
+                <ul class="work-stack"><li>Python</li><li>Power BI</li><li>Logistic regression</li></ul>
+               </div>
+              </div>
+            </article>
+
+            <article class="portfolio-item work-card" id="keeptrack" data-field="tools" data-tech="next-js python-flask cloudflare docker pydantic-logfire python">
+              <div class="work-media"><img src="/assets/work/keeptrack.webp" alt="KeepTrack command centre with overdue tasks and leads" width="1193" height="569" loading="lazy"></div>
+              <div class="portfolio-body">
+                <p class="work-kind">AI and business tools · Our product</p>
+                <h3 class="portfolio-name"><a class="work-open" href="#keeptrack">KeepTrack: a manager’s aide for small teams</a></h3>
+                <p class="portfolio-desc">Part of the FRIDAYi suite. Task and team management for managers of small teams, with sales, projects, finance and HR in one app.</p>
+                <span class="work-cue" aria-hidden="true">View project</span>
+              </div>
+              <div class="work-detail">
+               <div class="work-detail-main">
+                <h3>The problem</h3>
+                <p>The manager of a small team often tracks customers, projects, money and people in separate tools, and chases updates by hand.</p>
+                <h3>What we built</h3>
+                <p>One app that covers CRM, projects, marketing, finance and HR. Its command centre shows what needs attention, such as overdue tasks and leads with no next step.</p>
+               </div>
+               <div class="work-detail-side">
+                <h3>Key features</h3>
+                <ul class="work-points"><li>Command centre with open issues across functions</li><li>Tasks picked out of meetings and documents by AI</li><li>Team view and email reminders</li><li>AI co-pilot for questions about the day</li></ul>
+                <h3>Tech stack</h3>
+                <ul class="work-stack"><li>Next.js</li><li>Python Flask</li><li>Render</li><li>Cloudflare</li><li>Docker</li><li>Pydantic Logfire</li></ul>
+               </div>
+              </div>
+            </article>
+
+            <article class="portfolio-item work-card" id="returns-agent" data-field="tools" data-tech="frappe-erpnext pydantic-logfire">
+              <div class="work-media"><svg class="work-diagram" viewBox="0 0 800 450" role="img" aria-label="ERP, warehouse, shipment tracking and partner discrepancy data feed one returns agent"><path d="M290 70 C380 70 400 190 480 205" fill="none" stroke="var(--gray-400)" stroke-width="2.5" stroke-dasharray="7 7"/><path d="M290 173 C360 173 400 210 480 215" fill="none" stroke="var(--gray-400)" stroke-width="2.5" stroke-dasharray="7 7"/><path d="M290 276 C360 276 400 240 480 235" fill="none" stroke="var(--gray-400)" stroke-width="2.5" stroke-dasharray="7 7"/><path d="M290 379 C380 379 400 260 480 245" fill="none" stroke="var(--gray-400)" stroke-width="2.5" stroke-dasharray="7 7"/><rect x="50" y="38" width="240" height="76" rx="16" fill="var(--yellow-tint)"/><rect x="50" y="32" width="240" height="76" rx="16" fill="#fff" stroke="var(--yellow-deep)" stroke-width="2.5"/><text class="mm-node-text" x="170.0" y="78.0" text-anchor="middle">ERP</text><rect x="50" y="141" width="240" height="76" rx="16" fill="var(--yellow-tint)"/><rect x="50" y="135" width="240" height="76" rx="16" fill="#fff" stroke="var(--yellow-deep)" stroke-width="2.5"/><text class="mm-node-text" x="170.0" y="181.0" text-anchor="middle">Warehouse</text><rect x="50" y="244" width="240" height="76" rx="16" fill="var(--yellow-tint)"/><rect x="50" y="238" width="240" height="76" rx="16" fill="#fff" stroke="var(--yellow-deep)" stroke-width="2.5"/><text class="mm-node-text" x="170.0" y="284.0" text-anchor="middle">Shipments</text><rect x="50" y="347" width="240" height="76" rx="16" fill="var(--yellow-tint)"/><rect x="50" y="341" width="240" height="76" rx="16" fill="#fff" stroke="var(--yellow-deep)" stroke-width="2.5"/><text class="mm-node-text" x="170.0" y="387.0" text-anchor="middle">Discrepancies</text><rect x="480" y="161" width="270" height="140" rx="16" fill="var(--blue-tint)"/><rect x="480" y="155" width="270" height="140" rx="16" fill="#fff" stroke="var(--blue)" stroke-width="2.5"/><text class="mm-node-text" x="615.0" y="223.0" text-anchor="middle">Returns agent</text><text class="mm-leaf-text" x="615.0" y="251.0" text-anchor="middle">on Frappe ERPNext</text></svg></div>
+              <div class="portfolio-body">
+                <p class="work-kind">AI and business tools · Client project</p>
+                <h3 class="portfolio-name"><a class="work-open" href="#returns-agent">AI agents for returns processing on ERPNext</a></h3>
+                <p class="portfolio-desc">Automates returns for a large D2C brand that sells through quick commerce and e-commerce partners.</p>
+                <span class="work-cue" aria-hidden="true">View project</span>
+              </div>
+              <div class="work-detail">
+               <div class="work-detail-main">
+                <h3>The problem</h3>
+                <p>Returns were handled largely by hand. The information needed for each one was spread over the ERP, the warehouse, shipment tracking and the partners’ discrepancy systems.</p>
+                <h3>What we built</h3>
+                <p>We ran requirements discovery from end to end and mapped the trigger points across all of those systems. We then built AI agents on Frappe ERPNext that take over the manual steps in the returns workflow. They are up and running.</p>
+               </div>
+               <div class="work-detail-side">
+                <h3>Key features</h3>
+                <ul class="work-points"><li>Trigger points mapped across four systems</li><li>Covers quick commerce and e-commerce partners</li></ul>
+                <h3>Tech stack</h3>
+                <ul class="work-stack"><li>Frappe ERPNext</li><li>AI agents</li><li>Pydantic Logfire</li></ul>
+               </div>
+              </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="section work-section" data-segment="education" aria-labelledby="seg-education">
+        <h2 class="section-title" id="seg-education" tabindex="-1">Education and learning</h2>
+        <div class="work-grid">
+            <article class="portfolio-item work-card" id="learnr" data-field="education" data-tech="next-js katex docker pydantic-logfire">
+              <div class="work-media"><img src="/assets/work/learnr.webp" alt="LEarnr home screen with a learning plan in progress" width="896" height="602" loading="lazy"></div>
+              <div class="portfolio-body">
+                <p class="work-kind">Education and learning · Our product</p>
+                <h3 class="portfolio-name"><a class="work-open" href="#learnr">LEarnr: self-learning with AI</a></h3>
+                <p class="portfolio-desc">Builds a study plan for any topic, then adapts as you learn.</p>
+                <span class="work-cue" aria-hidden="true">View project</span>
+              </div>
+              <div class="work-detail">
+               <div class="work-detail-main">
+                <h3>The problem</h3>
+                <p>Learning something new on your own means finding a course at the right level and knowing which parts to skip.</p>
+                <h3>What we built</h3>
+                <p>A short quiz finds out what you already know. AI then builds a plan of modules and activities for your goal, and gives feedback on each answer.</p>
+               </div>
+               <div class="work-detail-side">
+                <h3>Key features</h3>
+                <ul class="work-points"><li>Baseline quiz before the plan is made</li><li>Multiple choice, free-form, matching and reordering activities</li><li>Maths notation</li><li>Shared learning plans</li><li>Works without signing up</li></ul>
+                <h3>Tech stack</h3>
+                <ul class="work-stack"><li>Next.js</li><li>KaTeX</li><li>Docker</li><li>Pydantic Logfire</li></ul>
+                <p><a class="btn btn-primary" href="https://app.fridayi.com/apps/learnr" target="_blank" rel="noopener">Open LEarnr</a></p>
+               </div>
+              </div>
+            </article>
+
+            <article class="portfolio-item work-card" id="outscore" data-field="education" data-tech="next-js python-flask cloudflare docker pydantic-logfire python">
+              <div class="work-media"><img src="/assets/work/outscore.webp" alt="OutScore student dashboard with a maths session" width="1348" height="587" loading="lazy"></div>
+              <div class="portfolio-body">
+                <p class="work-kind">Education and learning · Our product</p>
+                <h3 class="portfolio-name"><a class="work-open" href="#outscore">OutScore: an AI companion app for schools</a></h3>
+                <p class="portfolio-desc">Assignments, exam prep and progress tracking for students in Grades 8 to 10.</p>
+                <span class="work-cue" aria-hidden="true">View project</span>
+              </div>
+              <div class="work-detail">
+               <div class="work-detail-main">
+                <h3>The problem</h3>
+                <p>Schools set homework, but making sure it is done and corrected takes more time than teachers have. Practice papers also don’t show a student which concept is weak.</p>
+                <h3>What we built</h3>
+                <p>Structured activities that teach a concept and show where the student goes wrong. AI corrects the work and writes a report card on what to revise.</p>
+               </div>
+               <div class="work-detail-side">
+                <h3>Key features</h3>
+                <ul class="work-points"><li>Maths, English, Science and Social Sciences</li><li>Completion tracking for teachers</li><li>AI correction and report cards</li><li>Reports for parent-teacher meetings</li></ul>
+                <h3>Tech stack</h3>
+                <ul class="work-stack"><li>Next.js</li><li>Python Flask</li><li>Render</li><li>Cloudflare</li><li>Docker</li><li>Pydantic Logfire</li></ul>
+                <p><a class="btn btn-primary" href="https://outscore.in/" target="_blank" rel="noopener">Visit outscore.in</a></p>
+               </div>
+              </div>
+            </article>
+
+            <article class="portfolio-item work-card" id="spoken-english" data-field="education" data-tech="openai-whisper moodle-lms-api linux apache mysql php">
+              <div class="work-media"><img src="/assets/work/spoken-english.webp" alt="Speaking practice exercise in the spoken English app" width="1018" height="560" loading="lazy"></div>
+              <div class="portfolio-body">
+                <p class="work-kind">Education and learning · Client project</p>
+                <h3 class="portfolio-name"><a class="work-open" href="#spoken-english">Spoken English coach with Moodle</a></h3>
+                <p class="portfolio-desc">A mobile app that assesses pronunciation, grammar and fluency for 6,000 rural scholarship students.</p>
+                <span class="work-cue" aria-hidden="true">View project</span>
+              </div>
+              <div class="work-detail">
+               <div class="work-detail-main">
+                <h3>The problem</h3>
+                <p>Rural scholarship students had few chances to practise speaking English and get feedback on it.</p>
+                <h3>What we built</h3>
+                <p>An AI app that listens, scores and corrects, so students can practise in private. Progress and certificates sync with Moodle, and teachers follow along on a dashboard.</p>
+                <h3>Results</h3>
+                <ul class="work-points"><li>Built for 6,000 scholarship students</li><li>Fits into the existing Moodle courses</li></ul>
+               </div>
+               <div class="work-detail-side">
+                <h3>Key features</h3>
+                <ul class="work-points"><li>Live speech analysis that adapts to accents</li><li>Lesson paths based on CEFR levels</li><li>Activities and evaluations</li><li>Teacher dashboard</li></ul>
+                <h3>Tech stack</h3>
+                <ul class="work-stack"><li>OpenAI Whisper</li><li>Moodle LMS API</li><li>Linux</li><li>Apache</li><li>MySQL</li><li>PHP</li></ul>
+               </div>
+              </div>
+            </article>
+
+            <article class="portfolio-item work-card" id="docguide" data-field="education" data-tech="angular python-flask llamaindex openai pinecone mysql mongodb redis celery docker aws whatsapp pydantic-logfire python">
+              <div class="work-media"><img src="/assets/work/whatsapp-learning.webp" alt="DocGuide chat on WhatsApp with a chapter overview" width="1280" height="720" loading="lazy"></div>
+              <div class="portfolio-body">
+                <p class="work-kind">Education and learning · Client project</p>
+                <h3 class="portfolio-name"><a class="work-open" href="#docguide">DocGuide: learning on WhatsApp with AI assessment</a></h3>
+                <p class="portfolio-desc">Short training modules sent on WhatsApp, with assessments graded by AI, for teams spread over many places.</p>
+                <span class="work-cue" aria-hidden="true">View project</span>
+              </div>
+              <div class="work-detail">
+               <div class="work-detail-main">
+                <h3>The problem</h3>
+                <p>People who work in the field have little time for a learning portal, and many never open one.</p>
+                <h3>What we built</h3>
+                <p>Training arrives on WhatsApp in short sections, one day at a time. Learners take a quiz in the chat and AI grades it straight away.</p>
+                <h3>Results</h3>
+                <ul class="work-points"><li>Training that fits into a working day</li><li>Feedback while the lesson is still fresh</li></ul>
+               </div>
+               <div class="work-detail-side">
+                <h3>Key features</h3>
+                <ul class="work-points"><li>One short section a day</li><li>Quizzes that adapt to the learner</li><li>Feedback in the same chat</li></ul>
+                <h3>Tech stack</h3>
+                <ul class="work-stack"><li>Angular</li><li>Python Flask</li><li>LlamaIndex</li><li>OpenAI</li><li>Pinecone</li><li>MySQL</li><li>MongoDB</li><li>Redis</li><li>Celery</li><li>Docker</li><li>AWS</li><li>WhatsApp Business API</li><li>Pydantic Logfire</li></ul>
+               </div>
+              </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="section work-section" data-segment="health" aria-labelledby="seg-health">
+        <h2 class="section-title" id="seg-health" tabindex="-1">Health</h2>
+        <div class="work-grid">
+            <article class="portfolio-item work-card" id="triaging" data-field="health" data-tech="next-js python-flask cloudflare databricks docker pydantic-logfire python">
+              <div class="work-media"><img src="/assets/work/triaging.webp" alt="Nurse dashboard showing patients by triage stage" width="1400" height="735" loading="lazy"></div>
+              <div class="portfolio-body">
+                <p class="work-kind">Health · Prototype</p>
+                <h3 class="portfolio-name"><a class="work-open" href="#triaging">Patient triaging for a public health centre</a></h3>
+                <p class="portfolio-desc">A quick prototype for intake assessment and priority routing.</p>
+                <span class="work-cue" aria-hidden="true">View project</span>
+              </div>
+              <div class="work-detail">
+               <div class="work-detail-main">
+                <h3>The problem</h3>
+                <p>Nurses at a public health centre need to see quickly which patients are waiting, and who needs care first.</p>
+                <h3>What we built</h3>
+                <p>A nurse dashboard that moves each patient through registration, a vitals check, a red-flag check and a patient summary.</p>
+               </div>
+               <div class="work-detail-side">
+                <h3>Key features</h3>
+                <ul class="work-points"><li>Patients shown by stage</li><li>Red-flag checks after vitals</li><li>Counts of active and high-priority patients</li></ul>
+                <h3>Tech stack</h3>
+                <ul class="work-stack"><li>Next.js</li><li>Python Flask</li><li>Render</li><li>Cloudflare</li><li>Databricks</li><li>Docker</li><li>Pydantic Logfire</li></ul>
+               </div>
+              </div>
+            </article>
+
+            <article class="portfolio-item work-card" id="health-assistant" data-field="health" data-tech="whatsapp python-flask angular mysql pinecone openai claude docker pydantic-logfire python">
+              <div class="work-media"><img src="/assets/work/health-assistant.webp" alt="Analytics assistant answering a question with a chart" width="1280" height="720" loading="lazy"></div>
+              <div class="portfolio-body">
+                <p class="work-kind">Health · Client project</p>
+                <h3 class="portfolio-name"><a class="work-open" href="#health-assistant">Analytics assistant across health programmes</a></h3>
+                <p class="portfolio-desc">Connects data from several public health programmes and answers questions on the web and on WhatsApp.</p>
+                <span class="work-cue" aria-hidden="true">View project</span>
+              </div>
+              <div class="work-detail">
+               <div class="work-detail-main">
+                <h3>The problem</h3>
+                <p>Field workers and leaders needed the same programme data, but field workers were unlikely to open a dashboard.</p>
+                <h3>What we built</h3>
+                <p>An analytics platform with web dashboards for leaders and a WhatsApp chatbot for the field. Both take questions in plain language.</p>
+                <h3>Results</h3>
+                <ul class="work-points"><li>Field workers get answers in an app they already use</li><li>Staff now ask for new analytics features</li></ul>
+               </div>
+               <div class="work-detail-side">
+                <h3>Key features</h3>
+                <ul class="work-points"><li>Questions about PDFs on WhatsApp</li><li>Dashboards and reports made from plain language</li><li>Role-based access with detailed permissions</li></ul>
+                <h3>Tech stack</h3>
+                <ul class="work-stack"><li>WhatsApp Business API</li><li>Python Flask</li><li>Angular</li><li>MySQL</li><li>Pinecone</li><li>OpenAI</li><li>Claude</li><li>Docker</li><li>Pydantic Logfire</li></ul>
+               </div>
+              </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="section work-section" data-segment="public" aria-labelledby="seg-public">
+        <h2 class="section-title" id="seg-public" tabindex="-1">Nonprofits and public interest</h2>
+        <div class="work-grid cols-3">
+            <article class="portfolio-item work-card" id="grants-hub" data-field="public" data-tech="rag python-flask next-js aws docker mysql openai claude pinecone pydantic-logfire python">
+              <div class="work-media"><img src="/assets/work/grants-hub.webp" alt="Grant document editor with sections and input notes" width="1347" height="574" loading="lazy"></div>
+              <div class="portfolio-body">
+                <p class="work-kind">Nonprofits and public interest · Client project</p>
+                <h3 class="portfolio-name"><a class="work-open" href="#grants-hub">AI drafting for grant applications</a></h3>
+                <p class="portfolio-desc">Drafts, reviews and revises grant documents for philanthropic foundations.</p>
+                <span class="work-cue" aria-hidden="true">View project</span>
+              </div>
+              <div class="work-detail">
+               <div class="work-detail-main">
+                <h3>The problem</h3>
+                <p>Grant teams spent their time assembling and checking long documents, which left less of it for judging impact.</p>
+                <h3>What we built</h3>
+                <p>A pipeline that drafts and reviews proposals, budgets and impact reports section by section, starting from the team’s own notes and files.</p>
+                <h3>Results</h3>
+                <ul class="work-points"><li>Reviewers spend their time on impact</li><li>Faster grant evaluation</li></ul>
+               </div>
+               <div class="work-detail-side">
+                <h3>Key features</h3>
+                <ul class="work-points"><li>Section-by-section drafting from input notes</li><li>Automatic summaries</li><li>Reviewer assignment</li><li>Templates and document collections</li></ul>
+                <h3>Tech stack</h3>
+                <ul class="work-stack"><li>Hybrid RAG</li><li>Python Flask</li><li>Next.js</li><li>AWS</li><li>Docker</li><li>MySQL</li><li>OpenAI</li><li>Claude</li><li>Pinecone</li><li>Pydantic Logfire</li></ul>
+               </div>
+              </div>
+            </article>
+
+            <article class="portfolio-item work-card" id="fractional-cto" data-field="public" data-tech="aws openedx wordpress">
+              <div class="work-media"><svg class="work-diagram" viewBox="0 0 800 450" role="img" aria-label="On the OpenEdx project: 41% lower infrastructure cost, $1.2M saved a year and 99.99% uptime"><rect x="45" y="146" width="220" height="170" rx="16" fill="var(--blue-tint)"/><rect x="45" y="140" width="220" height="170" rx="16" fill="#fff" stroke="var(--blue)" stroke-width="2.5"/><text class="work-diagram-stat" x="155" y="222" text-anchor="middle">41%</text><text class="mm-leaf-text" x="155" y="266" text-anchor="middle">lower cost</text><rect x="290" y="146" width="220" height="170" rx="16" fill="var(--yellow-tint)"/><rect x="290" y="140" width="220" height="170" rx="16" fill="#fff" stroke="var(--yellow-deep)" stroke-width="2.5"/><text class="work-diagram-stat" x="400" y="222" text-anchor="middle">$1.2M</text><text class="mm-leaf-text" x="400" y="266" text-anchor="middle">saved a year</text><rect x="535" y="146" width="220" height="170" rx="16" fill="var(--red-tint)"/><rect x="535" y="140" width="220" height="170" rx="16" fill="#fff" stroke="var(--red)" stroke-width="2.5"/><text class="work-diagram-stat" x="645" y="222" text-anchor="middle">99.99%</text><text class="mm-leaf-text" x="645" y="266" text-anchor="middle">uptime</text></svg></div>
+              <div class="portfolio-body">
+                <p class="work-kind">Nonprofits and public interest · Client project</p>
+                <h3 class="portfolio-name"><a class="work-open" href="#fractional-cto">Fractional CTO for a national IT foundation</a></h3>
+                <p class="portfolio-desc">Tech consultancy for a foundation that supports 150+ grantees, to control cost and modernise DevOps across several projects.</p>
+                <span class="work-cue" aria-hidden="true">View project</span>
+              </div>
+              <div class="work-detail">
+               <div class="work-detail-main">
+                <h3>The problem</h3>
+                <p>The foundation supports 150+ grantees and runs several technology projects. It needed senior technology advice to keep their cost under control and modernise how they are run.</p>
+                <h3>What we did</h3>
+                <p>We worked as the foundation’s fractional CTO and advised on re-architecting for cost control and on DevOps across its projects. The results here are from one of them, an OpenEdx project.</p>
+                <h3>Results on the OpenEdx project</h3>
+                <ul class="work-points"><li>41% lower infrastructure cost, $1.2M saved a year</li><li>99.99% uptime</li></ul>
+               </div>
+               <div class="work-detail-side">
+                <h3>Scope</h3>
+                <ul class="work-points"><li>Roadmap for lower cloud costs</li><li>CI/CD pipeline design with GitHub Actions</li><li>Vendor evaluation and contract renegotiation</li></ul>
+                <h3>Tech stack</h3>
+                <ul class="work-stack"><li>AWS</li><li>GitHub Actions</li><li>OpenEdx</li><li>WordPress</li></ul>
+               </div>
+              </div>
+            </article>
+
+            <article class="portfolio-item work-card" id="incidents-portal" data-field="public" data-tech="next-js python-django postgresql prefect playwright celery redis openai docker pydantic-logfire python">
+              <div class="work-media"><img src="/assets/work/incidents-portal.webp" alt="Public Incidents Portal overview with incident totals" width="1150" height="568" loading="lazy"></div>
+              <div class="portfolio-body">
+                <p class="work-kind">Nonprofits and public interest · Client project</p>
+                <h3 class="portfolio-name"><a class="work-open" href="#incidents-portal">Public incident tracking portal</a></h3>
+                <p class="portfolio-desc">Gathers reports of public incidents from many websites and shows them on live dashboards, with search and filters.</p>
+                <span class="work-cue" aria-hidden="true">View project</span>
+              </div>
+              <div class="work-detail">
+               <div class="work-detail-main">
+                <h3>The problem</h3>
+                <p>Reports of the same incident appear in many places and in different words, so it is hard to count incidents or compare them.</p>
+                <h3>What we built</h3>
+                <p>A workflow visits many websites and fetches each report. The portal spots the ones about the same event and links them, and AI pulls out the place, cause, category and casualties for each new incident.</p>
+               </div>
+               <div class="work-detail-side">
+                <h3>Key features</h3>
+                <ul class="work-points"><li>Many sources read in parallel, hourly and daily</li><li>Duplicate reports linked to one incident</li><li>Search, with filters by category, sector, place and date</li><li>Totals for incidents, injuries and deaths</li></ul>
+                <h3>Tech stack</h3>
+                <ul class="work-stack"><li>Next.js</li><li>Python Django</li><li>PostgreSQL</li><li>Prefect</li><li>Playwright</li><li>Celery</li><li>Redis</li><li>OpenAI</li><li>Docker</li><li>Pydantic Logfire</li></ul>
+               </div>
+              </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="section work-section" data-segment="platforms" aria-labelledby="seg-platforms">
+        <h2 class="section-title" id="seg-platforms" tabindex="-1">Platforms and marketplaces</h2>
+        <div class="work-grid">
+            <article class="portfolio-item work-card" id="etf" data-field="platforms" data-tech="next-js python-flask cloudflare databricks docker pydantic-logfire python">
+              <div class="work-media"><img src="/assets/work/etf.webp" alt="Tokenised ETF dashboard with portfolio, orders and market watch" width="675" height="333" loading="lazy"></div>
+              <div class="portfolio-body">
+                <p class="work-kind">Platforms and marketplaces · Prototype</p>
+                <h3 class="portfolio-name"><a class="work-open" href="#etf">Trading platform for tokenised ETFs</a></h3>
+                <p class="portfolio-desc">A proof of concept for trading tokenised ETFs and following a portfolio.</p>
+                <span class="work-cue" aria-hidden="true">View project</span>
+              </div>
+              <div class="work-detail">
+               <div class="work-detail-main">
+                <h3>The problem</h3>
+                <p>A fintech venture wanted to show how trading in tokenised ETFs would work before building the full product.</p>
+                <h3>What we built</h3>
+                <p>A working proof of concept with a portfolio view, a buy and sell form and a market list of tokenised funds.</p>
+               </div>
+               <div class="work-detail-side">
+                <h3>Key features</h3>
+                <ul class="work-points"><li>Portfolio value and allocation</li><li>Market and limit orders</li><li>Market watch for tokenised ETFs</li></ul>
+                <h3>Tech stack</h3>
+                <ul class="work-stack"><li>Next.js</li><li>Python Flask</li><li>Render</li><li>Cloudflare</li><li>Databricks</li><li>Docker</li><li>Pydantic Logfire</li></ul>
+               </div>
+              </div>
+            </article>
+
+            <article class="portfolio-item work-card" id="storyfulls" data-field="platforms" data-tech="drupal php mysql">
+              <div class="work-media"><img src="/assets/work/storyfulls.webp" alt="Storyfulls home page with an illustrated reading forest" width="1353" height="588" loading="lazy"></div>
+              <div class="portfolio-body">
+                <p class="work-kind">Platforms and marketplaces · Client project</p>
+                <h3 class="portfolio-name"><a class="work-open" href="#storyfulls">Storyfulls: children’s books portal for parents</a></h3>
+                <p class="portfolio-desc">Helps parents find books that suit their child’s age.</p>
+                <span class="work-cue" aria-hidden="true">View project</span>
+              </div>
+              <div class="work-detail">
+               <div class="work-detail-main">
+                <h3>The problem</h3>
+                <p>Parents have thousands of children’s books to choose from and little help in finding one that suits their child’s age.</p>
+                <h3>What we built</h3>
+                <p>A discovery portal where parents browse and filter books, see what the community recommends and read about young readers.</p>
+               </div>
+               <div class="work-detail-side">
+                <h3>Key features</h3>
+                <ul class="work-points"><li>Filters by age and interest</li><li>Community picks</li><li>Reader profiles and blogs</li></ul>
+                <h3>Tech stack</h3>
+                <ul class="work-stack"><li>Drupal</li><li>PHP</li><li>MySQL</li></ul>
+                <p><a class="btn btn-primary" href="https://www.storyfulls.com/" target="_blank" rel="noopener">Visit storyfulls.com</a></p>
+               </div>
+              </div>
+            </article>
+        </div>
+    </section>
+
+    <p class="work-status work-sr" role="status"></p>
 </div>
+
+<dialog class="work-dialog" id="work-dialog" aria-labelledby="work-dialog-title">
+    <div class="work-dialog-bar">
+        <p class="work-kind"></p>
+        <button type="button" class="work-close" aria-label="Close project details"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    </div>
+    <div class="work-dialog-scroll" tabindex="-1">
+        <h2 id="work-dialog-title"></h2>
+        <p class="work-dialog-lead"></p>
+        <div class="work-dialog-media"></div>
+        <div class="work-dialog-body"></div>
+    </div>
+</dialog>
 
 <div class="dark-section">
     <div class="container" style="text-align: center;">
@@ -205,5 +670,6 @@
 
 <div id="site-footer"></div>
 <script src="/components.js"></script>
+<script src="/work/work.js?v=20261224"></script>
 </body>
 </html>
